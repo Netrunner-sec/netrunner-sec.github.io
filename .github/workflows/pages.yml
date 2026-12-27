@@ -28,6 +28,8 @@ jobs:
           cp assets/css/main.css _site/assets/css/
           mkdir -p _site/assets/img
           cp assets/img/avatar.png _site/assets/img/
+          mkdir -p _site/assets/data
+          cp assets/data/content.json _site/assets/data/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
