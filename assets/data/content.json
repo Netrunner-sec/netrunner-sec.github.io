@@ -1,0 +1,41 @@
+{
+    "schema": 1,
+    "content": {
+        "profile": {
+            "name": "",
+            "title": "",
+            "location": "",
+            "availability": "",
+            "specialties": "",
+            "goals": "",
+            "bio_pt": "",
+            "bio_en": ""
+        },
+        "projects": [],
+        "career": [],
+        "skills": [],
+        "certifications": [],
+        "security_content": [],
+        "governance": [],
+        "contacts": [],
+        "languages": [],
+        "desktop_icons": {
+            "6e726f7367616d657300000000000006": {
+                "name": "GAMES",
+                "kind": "folder",
+                "symbol": "🎮",
+                "content": "",
+                "target": "",
+                "position": "0",
+                "width": "640",
+                "height": "480",
+                "visible": "yes",
+                "start_menu": "yes",
+                "name_en": "GAMES",
+                "parent_id": "",
+                "icon_ref": "builtin-gamepad"
+            }
+        },
+        "icon_images": {}
+    }
+}
