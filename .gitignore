@@ -1,0 +1,21 @@
+.env
+.env.*
+*.log
+*.bak
+*.tmp
+*.zip
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+
+# NETRUNNER.OS release protection
+*.ps1
+*.sha256
+.env
+.env.*
+*.log
+*.bak
+*.zip
+backups/
+assets/docs/

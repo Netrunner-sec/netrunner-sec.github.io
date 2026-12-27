@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://netrunner-sec.github.io/sitemap.xml
