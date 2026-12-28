@@ -5,13 +5,62 @@
             "name": "Rafael Sampaio Brandao",
             "title": "Redes | Infraestrutura | Gestão de TI | Especialista em Governança de TI | Gestão de Vulnerabilidades e GMUD | GRC",
             "location": "Rio de Janeiro",
-            "availability": "Imediata",
+            "availability": "Disponibilidade Imediata",
             "specialties": "",
             "goals": "Atuar na área de Governança de TI, com foco em gestão de vulnerabilidades, governança de mudanças (GMUD\/CAB) e conformidade\r\ncom processos ITIL e frameworks de risco, contribuindo para a redução da exposição a riscos e a eficiência operacional da companhia.",
             "bio_pt": "Profissional de TI com mais de 10 anos de experiência em infraestrutura e segurança, com atuação consolidada em governança de\r\nmudanças (GMUD\/CAB) e gestão de vulnerabilidades em ambientes corporativos de alta criticidade. Experiência na priorização de\r\nvulnerabilidades por criticidade e exposição ao risco (CVSS), no acompanhamento de remediação via SLA, e na validação técnica de\r\nmudanças para mitigação de riscos operacionais.\r\nVivência na aplicação de processos ITIL (Mudança, Incidente e Problema) e frameworks de governança e risco (COBIT, NIST, CIS\r\nControls, MITRE ATT\u0026CK), com atuação direta em GRC, apoio a auditorias internas\/externas e interface entre times de infraestrutura,\r\nsegurança e operações.\r\nExperiência complementar em administração de servidores Windows e Linux, Active Directory, virtualização VMware e monitoramento\r\ncontínuo, o que garante visão técnica de ponta a ponta na avaliação de impacto e risco das mudanças e vulnerabilidades geridas.",
             "bio_en": ""
         },
-        "projects": [],
+        "projects": [
+            {
+                "name": "NEXUS PROJECT INTELLIGENCE - NPI",
+                "description": "Plataforma web de inteligência e gestão de portfólio de projetos, desenvolvida para centralizar, catalogar e analisar informações provenientes de exportações de conversas do ChatGPT. Possui dashboard analítico, inventário de projetos e conversas, classificação assistida, resolução de homônimos, gestão de associações, recuperação de vínculos e trilha de auditoria.\r\n\r\nA solução conta com interface responsiva Intelligence Workspace, arquitetura modular, controle de integridade, segurança de dados e mecanismos de backup e rollback. O MVP foi consolidado com 9.373 registros preservados e 22 testes técnicos aprovados, sem falhas reportadas.",
+                "technologies": "PHP 8.3, MariaDB 10.4, HTML5, CSS3, SQL, JSON, PowerShell, Apache, XAMPP, SHA-256 e SVG.",
+                "category": "Business Intelligence | Gestão de Projetos | Data Analytics | Desenvolvimento Web",
+                "status": "Concluído — MVP v2.0.0 homologado tecnicamente e aprovado para utilização local, em fase de manutenção evolutiva e corretiva.",
+                "github": "https:\/\/github.com\/Netrunner-sec\/NEXUS-PROJECT-INTELLIGENCE"
+            },
+            {
+                "name": "NEXUS PROJECT CONTROL — MODS MANAGEMENT",
+                "description": "Plataforma de gestão, governança e controle de projetos de software, desenvolvida para centralizar roadmaps, fases, entregas, tarefas, dependências, módulos e indicadores de desempenho. Possui gerenciamento de inventário hierárquico, versionamento, manifestos JSON, referências de pacotes modulares, controle de mudanças, gestão de riscos, auditoria, evidências, backup e recuperação. Inclui dashboards gerenciais, Kanban, gráfico de Gantt, controle de acesso baseado em perfis (RBAC) e arquitetura preparada para futura integração com o Career Nexus 2.0 e o Nexus Module Engine (NME).",
+                "technologies": "PHP 8.3, MariaDB 10.4, SQL, HTML5, CSS3, JavaScript, JSON, PowerShell, Apache, XAMPP, PDO, Windows DPAPI e SHA-256.",
+                "category": "Gestão de Projetos | Governança de TI | Engenharia de Software | Segurança da Informação | Gestão de Módulos | GRC",
+                "status": "MVP concluído — v2.0.0 | Inventário Hierárquico v1.0.0 concluído | 36 entregas funcionais aceitas | Operacional em ambiente local, com homologação para produção pendente.",
+                "github": "https:\/\/github.com\/Netrunner-sec\/NEXUS-PROJECT-CONTROL-MODS-MANAGEMENT"
+            },
+            {
+                "name": "NETRUNNER.OS — Portfolio \u0026 AdminCP",
+                "description": "Portfólio profissional interativo inspirado em sistemas operacionais clássicos, com interface desktop retrô, gerenciamento de janelas, aplicativos, jogos e navegação personalizada. Possui painel administrativo independente para gerenciamento de conteúdo, currículos, projetos, certificações, formação acadêmica e competências profissionais, com autenticação segura, auditoria, backup, recuperação e publicação controlada via GitHub Pages.",
+                "technologies": "HTML5, CSS3, JavaScript, PHP 8.3, JSON, PowerShell, Git, GitHub, GitHub Actions, GitHub Pages, Apache e XAMPP.",
+                "category": "Desenvolvimento Web | Engenharia de Software | Segurança da Informação | Portfólio Profissional",
+                "status": "Publicado — v1.2.0 | Em evolução contínua.",
+                "github": "https:\/\/github.com\/Netrunner-sec\/NETRUNNER.OS"
+            },
+            {
+                "name": "Career Nexus 2.0",
+                "description": "Plataforma web de gestão estratégica de carreira, desenvolvida para centralizar oportunidades profissionais, candidaturas, competências, entrevistas, desenvolvimento profissional e planejamento de carreira. Possui arquitetura modular NME, governança, indicadores de desempenho, segurança, auditoria e gestão do ciclo de vida profissional.",
+                "technologies": "PHP 8.3, MariaDB 10.4, HTML5, CSS3, JavaScript, JSON, Apache, PowerShell, Xampp e NME (Nexus Module Engine)",
+                "category": "Gestão de Carreira | Desenvolvimento Web | HR Tech | Governança | Segurança da Informação",
+                "status": "Em desenvolvimento — Versão 2.0, com arquitetura modular e expansão contínua.",
+                "github": "https:\/\/github.com\/Netrunner-sec\/Career-Nexus-2.0"
+            },
+            {
+                "name": "J.A.R.V.I.S. — Projeto Autoral de Inteligência Artificial Multimodal",
+                "description": "Idealização, arquitetura, desenvolvimento assistido e implantação do J.A.R.V.I.S. — Sentient Edition Ultra Compact v1.2.0, projeto autoral de inteligência artificial multimodal com processamento local.\r\n\r\nIntegração de modelos de linguagem (LLM), visão computacional, reconhecimento de voz, síntese de fala, automação de tarefas e avatar holográfico interativo.\r\n\r\nAplicação de Security by Design, Privacy by Design, Default Deny, controles de acesso, proteção CSRF, gestão de privacidade, integridade SHA-256, backup e rollback.\r\n\r\nGovernança de projetos baseada em roadmaps, versionamento, rastreabilidade, gestão de requisitos e homologação funcional em ambiente local.",
+                "technologies": "PHP, JavaScript, MariaDB, PowerShell, JSON, API REST, Canvas 2D, Apache, Ollama, Qwen3 e Moondream.",
+                "category": "Inteligência Artificial, Automação e Assistentes Virtuais.",
+                "status": "Concluído — v1.2.0, validado funcionalmente em ambiente local.",
+                "github": "https:\/\/github.com\/Netrunner-sec\/J.A.R.V.I.S"
+            },
+            {
+                "name": "Elifoot 98 Online",
+                "description": "Projeto autoral de recriação e modernização do clássico Elifoot 98 para ambiente web, preservando a essência do gerenciamento de futebol. Contempla gestão de clubes, jogadores, transferências, competições, finanças, simulação de partidas e desenvolvimento do modo multiplayer online.",
+                "technologies": "PHP, MariaDB, JavaScript, JSON, HTML5, CSS3, AJAX (Fetch API), Apache e XAMPP.",
+                "category": "Desenvolvimento de Jogos | Game Development | Simulação Esportiva",
+                "status": "Em desenvolvimento — implementação e testes funcionais, incluindo o modo multiplayer.",
+                "github": "https:\/\/github.com\/Netrunner-sec\/Elifoot-98-Online"
+            }
+        ],
         "career": [
             {
                 "company": "Extreme Digital System (EDS)",
@@ -65,52 +114,52 @@
         ],
         "skills": [
             {
-                "name": "GMUD\/CAB, ITIL (Mudança, Incidente, Problema), Gestão de Vulnerabilidades (CVSS, priorização por criticidade\r\ne risco), COBIT, NIST, CIS Controls, MITRE ATT\u0026CK, LGPD, GRC, apoio a auditorias",
-                "category": "Governança e Risco",
-                "level": "N\/A",
-                "experience": "N\/A"
+                "name": "Governança e Risco",
+                "category": "GMUD\/CAB, ITIL (Mudança, Incidente, Problema), Gestão de Vulnerabilidades (CVSS, priorização por criticidade\r\ne risco), COBIT, NIST, CIS Controls, MITRE ATT\u0026CK, LGPD, GRC, apoio a auditorias",
+                "level": "",
+                "experience": ""
             },
             {
-                "name": "Windows Server, Linux, Active Directory, DNS, DHCP, GPO, NPS",
-                "category": "Infraestrutura",
-                "level": "N\/A",
-                "experience": "N\/A"
+                "name": "Infraestrutura",
+                "category": "Windows Server, Linux, Active Directory, DNS, DHCP, GPO, NPS",
+                "level": "",
+                "experience": ""
             },
             {
-                "name": "VMware, Nutanix, Docker, OpenShift, Portainer",
-                "category": "Virtualização e Conteinerização",
-                "level": "N\/A",
-                "experience": "N\/A"
+                "name": "Virtualização e Conteinerização",
+                "category": "VMware, Nutanix, Docker, OpenShift, Portainer",
+                "level": "",
+                "experience": ""
             },
             {
-                "name": "Zabbix,\r\nGrafana, Dynatrace, Cacti, Prometheus, OpenVAS",
-                "category": "Monitoramento",
-                "level": "N\/A",
-                "experience": "N\/A"
+                "name": "Monitoramento",
+                "category": "Zabbix, Grafana, Dynatrace, Cacti, Prometheus, OpenVAS",
+                "level": "",
+                "experience": ""
             },
             {
-                "name": "Palo Alto NGFW, BlockBit, Wazuh, Trend Micro, McAfee ePO, CyberArk,\r\nKaspersky",
-                "category": "Segurança",
-                "level": "N\/A",
-                "experience": "N\/A"
+                "name": "Segurança",
+                "category": "Palo Alto NGFW, BlockBit, Wazuh, Trend Micro, McAfee ePO, CyberArk, Kaspersky",
+                "level": "",
+                "experience": ""
             },
             {
-                "name": "GLPI, ServiceNow, Remedy (BMC)",
-                "category": "Atendimento de chamados",
-                "level": "N\/A",
-                "experience": "N\/A"
+                "name": "ITSM",
+                "category": "GLPI, ServiceNow, Remedy (BMC)",
+                "level": "",
+                "experience": ""
             },
             {
-                "name": "SQL Server, PostgreSQL, MYSQL, MariaDB, Oracle",
-                "category": "Banco de dados",
-                "level": "N\/A",
-                "experience": "N\/A"
+                "name": "Banco de dados",
+                "category": "SQL Server, PostgreSQL, MYSQL, MariaDB, Oracle",
+                "level": "",
+                "experience": ""
             },
             {
-                "name": "Scrum, Kanban, Six Sigma",
-                "category": "Agilidade",
-                "level": "N\/A",
-                "experience": "N\/A"
+                "name": "Agilidade",
+                "category": "Scrum, Kanban, Six Sigma",
+                "level": "",
+                "experience": ""
             }
         ],
         "certifications": [
@@ -207,22 +256,22 @@
             {
                 "name": "Telefone",
                 "value": "21 98411-1331",
-                "description": "N\/A"
+                "description": ""
             },
             {
                 "name": "Linkedin",
                 "value": "https:\/\/www.linkedin.com\/in\/rafabrand\/",
-                "description": "N\/A"
+                "description": ""
             },
             {
                 "name": "Curriculo Lattes",
                 "value": "lattes.cnpq.br\/4126378726623632",
-                "description": "N\/A"
+                "description": ""
             },
             {
                 "name": "Github",
                 "value": "https:\/\/github.com\/Netrunner-sec",
-                "description": "N\/A"
+                "description": ""
             }
         ],
         "languages": [],
