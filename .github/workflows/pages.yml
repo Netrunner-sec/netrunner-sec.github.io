@@ -30,6 +30,8 @@ jobs:
           cp assets/img/avatar.png _site/assets/img/
           mkdir -p _site/assets/data
           cp assets/data/content.json _site/assets/data/
+          mkdir -p _site/assets/docs
+          for f in assets/docs/resume-pt-BR.pdf assets/docs/resume-en.pdf; do if [ -f "$f" ]; then cp "$f" _site/assets/docs/; fi; done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

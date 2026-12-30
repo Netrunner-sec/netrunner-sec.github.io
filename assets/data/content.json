@@ -443,6 +443,16 @@
                 "icon_ref": "builtin-gamepad"
             }
         },
-        "icon_images": {}
+        "icon_images": {},
+        "resumes": [
+            {
+                "lang": "pt-BR",
+                "sha256": "6c7211a29070a8787e6f5cc12d339cc5180af73d0c2964d12e5f38d7ac0386e2"
+            },
+            {
+                "lang": "en",
+                "sha256": "335b6c7727effa0607ad9b505443346140b7415d8b12e666bd941baca8741c74"
+            }
+        ]
     }
 }
